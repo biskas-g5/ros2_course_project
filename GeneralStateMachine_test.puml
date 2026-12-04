@@ -1,0 +1,257 @@
+@startuml MissionStateMachine_Classes_test
+title MissionStateMachineNode — диаграмма классов (финальная версия)
+
+skinparam classAttributeIconSize 0
+skinparam linetype ortho
+
+' =========================================================
+'  Фреймворк ROS2
+' =========================================================
+package "rclpy.lifecycle (фреймворк)" {
+  class LifecycleNode <<framework>> {
+    + on_configure(state)  : TransitionCallbackReturn
+    + on_activate(state)   : TransitionCallbackReturn
+    + on_deactivate(state) : TransitionCallbackReturn
+    + on_cleanup(state)    : TransitionCallbackReturn
+    + create_lifecycle_publisher(...)
+    + create_timer(period, cb)
+  }
+  class ActionClient <<framework>> {
+    + send_goal_async(goal, feedback_cb) : Future
+    + cancel_goal_async() : Future
+  }
+}
+
+' =========================================================
+'  Оркестратор
+' =========================================================
+package "orchestrator" {
+
+  class MissionStateMachineNode {
+    ' --- Состояние машины ---
+    - _state          : BaseState
+    - _prev_state     : BaseState
+
+    ' --- Матрица разрешённых переходов (правка 6) ---
+    - _allowed_transitions : dict[type, set[type]]
+
+    ' --- Watchdog: контроль «зависаний» через feedback (правка 6) ---
+    - _watchdog_period    : float
+    - _watchdog_timer     : Timer
+    - _last_activity_ts   : float
+
+    ' --- ROS2 интерфейсы ---
+    - _mission_sub    : Subscription
+    - _estop_sub      : Subscription
+    - _status_pub     : LifecyclePublisher
+
+    ' --- Lifecycle (правка 7) ---
+    + on_configure(state)  : TransitionCallbackReturn
+    + on_activate(state)   : TransitionCallbackReturn
+    + on_deactivate(state) : TransitionCallbackReturn
+    + on_cleanup(state)    : TransitionCallbackReturn
+
+    ' --- Управление переходами ---
+    + transition_to(new_state : BaseState, event : StateEvent) : bool
+    - _validate_transition(from_ : type, to_ : type) : bool
+    - _on_enter(s : BaseState, event : StateEvent) : void
+    - _on_exit(s : BaseState) : void
+
+    ' --- Обработчики входящих событий ---
+    - _mission_cb(msg) : void
+    - _estop_cb(msg)   : void
+
+    ' --- Watchdog ---
+    - _watchdog_tick() : void
+    - _bump_activity() : void
+  }
+
+  ' =========================================================
+  '  Базовое состояние
+  ' =========================================================
+  abstract class BaseState <<abstract>> {
+    # _logger     : Logger
+    # _node_ref   : MissionStateMachineNode
+
+    ' Данные приходят ПАРАМЕТРОМ в методы (правка 2)
+    + {abstract} start_state(event : StateEvent)  : bool
+    + {abstract} stop_state()                     : bool
+    + {abstract} pause_state()                    : bool
+    + {abstract} resume_state()                   : bool
+
+    ' Обратная связь в оркестратор
+    + {abstract} get_health()                     : StateHealth
+    + on_state_update(event : StateEvent)         : void
+
+    ' Для watchdog (правка 6)
+    + get_last_activity_ts() : float
+    + is_stalled(now : float) : bool
+  }
+
+  ' =========================================================
+  '  Конкретные состояния
+  ' =========================================================
+  class Idle {
+    + start_state(event)  : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
+    + get_health()        : StateHealth
+  }
+
+  class GoToPoint {
+    - _nav_client : ActionClient
+    - _last_feedback_ts : float
+    + start_state(event : GoToPointEvent) : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
+    + get_health()        : StateHealth
+    + on_state_update(event : StateEvent) : void
+    - _feedback_cb(fb_msg) : void
+    - _result_cb(future)   : void
+  }
+
+  class OnlineControl {
+    - _cmd_pub    : LifecyclePublisher
+    - _joy_sub    : Subscription
+    + start_state(event) : bool
+    + stop_state()       : bool
+    + pause_state()      : bool
+    + resume_state()     : bool
+    + get_health()       : StateHealth
+    + on_state_update(event) : void
+  }
+
+  class MapExploring {
+    - _explore_client   : ActionClient
+    - _last_feedback_ts : float
+    + start_state(event) : bool
+    + stop_state()       : bool
+    + pause_state()      : bool
+    + resume_state()     : bool
+    + get_health()       : StateHealth
+    - _feedback_cb(fb_msg) : void
+  }
+
+  class Paused {
+    - _suspended : BaseState
+    + start_state(event) : bool
+    + stop_state()       : bool
+    + pause_state()      : bool
+    + resume_state()     : bool
+    + get_health()       : StateHealth
+    + get_suspended()    : BaseState
+  }
+
+  ' =========================================================
+  '  Контракты данных (dataclass, правка 2)
+  ' =========================================================
+  class StateEvent <<dataclass>> {
+    + type    : str
+    + payload : dict
+    + ts      : float
+  }
+
+  class GoToPointEvent <<dataclass>> {
+    + target_pose : PoseStamped
+    + timeout_s   : float
+  }
+
+  class OnlineControlEvent <<dataclass>> {
+    + source : str
+  }
+
+  class MapExploringEvent <<dataclass>> {
+    + area_bounds : list
+  }
+
+  enum StateHealth {
+    RUNNING
+    SUCCEEDED
+    FAILED
+    STALLED
+    UNKNOWN
+  }
+
+  ' --- Константы матрицы переходов (правка 6) ---
+  class TransitionTable <<constant>> {
+    + ALLOWED : dict[type, set[type]]
+  }
+}
+
+' =========================================================
+'  Связи
+' =========================================================
+
+' Наследование lifecycle
+LifecycleNode <|-- MissionStateMachineNode
+
+' Состояния
+BaseState <|.. Idle
+BaseState <|.. GoToPoint
+BaseState <|.. OnlineControl
+BaseState <|.. MapExploring
+BaseState <|.. Paused
+
+' Агрегация / композиция
+MissionStateMachineNode o-- BaseState       : _state / _prev_state
+Paused o-- BaseState                        : _suspended
+MissionStateMachineNode *-- TransitionTable : использует
+MissionStateMachineNode o-- StateEvent      : принимает
+
+' Зависимости: состояния принимают data-classes
+BaseState     ..> StateEvent          : параметр start_state
+GoToPoint     ..> GoToPointEvent      : параметр start_state
+OnlineControl ..> OnlineControlEvent  : параметр start_state
+MapExploring  ..> MapExploringEvent   : параметр start_state
+BaseState     ..> StateHealth         : возврат get_health
+
+' Action + feedback (правки 3 и 6)
+GoToPoint     --> ActionClient : _nav_client
+MapExploring  --> ActionClient : _explore_client
+ActionClient  ..> GoToPoint    : feedback_cb()  «async push»
+ActionClient  ..> MapExploring : feedback_cb()  «async push»
+
+' Оркестратор управляет временем
+MissionStateMachineNode --> LifecycleNode : create_timer() → watchdog
+
+' =========================================================
+'  Заметки
+' =========================================================
+' note top of MissionStateMachineNode
+'   Правки, реализованные здесь:
+'   • Правка 1: переименован в MissionStateMachineNode
+'   • Правка 2: данные приходят в состояния параметром
+'              start_state(event), не хранятся в полях
+'   • Правка 3: feedback через _feedback_cb (ActionClient push)
+'   • Правка 6: _allowed_transitions + _watchdog_timer,
+'              который раз в _watchdog_period проверяет
+'              get_last_activity_ts() у текущего состояния
+'   • Правка 7: наследование от rclpy LifecycleNode
+' end note
+
+' note right of BaseState
+'   Правка 2: BaseState НЕ содержит
+'   полей input_data/output_data.
+'   Всё, что нужно — приходит
+'   параметром event: StateEvent.
+' end note
+
+' note right of GoToPoint
+'   Правка 3 + 6:
+'   _feedback_cb обновляет _last_feedback_ts.
+'   Watchdog в оркестраторе сравнивает
+'   now - get_last_activity_ts() > timeout
+'   и, если да, переводит состояние в Idle.
+' end note
+
+' note bottom of TransitionTable
+'   Пример:
+'   Idle        → {GoToPoint, MapExploring, OnlineControl}
+'   GoToPoint   → {Idle, Paused, OnlineControl}
+'   Paused      → {GoToPoint, MapExploring, OnlineControl, Idle}
+'   OnlineControl → {Idle, Paused}
+'   Проверяется в _validate_transition().
+' end note
+@enduml
