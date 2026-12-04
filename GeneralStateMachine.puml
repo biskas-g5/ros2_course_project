@@ -1,0 +1,99 @@
+@startuml MissionStateMachine_Classes_Full
+
+package "rclpy"{
+  class Node
+
+  class MissionStateMachineNode {
+    - self.RefClass          : MissionStateMachine
+  }
+
+}
+
+
+package "orchestrator" {
+
+  class MissionStateMachine {
+    - self._current_state       : BaseState
+    - self.parent
+
+    + HandleStates()
+  }
+
+  abstract class BaseState <<abstract>> {
+
+    +state_completion_step: [int, int]
+    
+    + start_state(node: MissionStateMachineNode)       : bool
+    + stop_state(node: MissionStateMachineNode)        : bool
+    + pause_state(node: MissionStateMachineNode)       : bool
+    + resume_state(node: MissionStateMachineNode)      : bool
+  
+
+  }
+
+  class Idle {
+    -state_completion_step: [int, int] 
+
+    + start_state(node: MissionStateMachineNode)       : bool
+    + stop_state(node: MissionStateMachineNode)        : bool
+    + pause_state(node: MissionStateMachineNode)       : bool
+    + resume_state(node: MissionStateMachineNode)      : bool
+  }
+
+  class GoToPoint {
+    -state_completion_step: [int, int]
+
+    + start_state(node: MissionStateMachineNode)       : bool
+    + stop_state(node: MissionStateMachineNode)        : bool
+    + pause_state(node: MissionStateMachineNode)       : bool
+    + resume_state(node: MissionStateMachineNode)      : bool
+  }
+
+  class OnlineControl {
+    -state_completion_step: [int, int]
+
+    + start_state(node: MissionStateMachineNode)       : bool
+    + stop_state(node: MissionStateMachineNode)        : bool
+    + pause_state(node: MissionStateMachineNode)       : bool
+    + resume_state(node: MissionStateMachineNode)      : bool
+  }
+
+  class MapExploring {
+    -state_completion_step: [int, int]
+
+    + start_state(node: MissionStateMachineNode)       : bool
+    + stop_state(node: MissionStateMachineNode)        : bool
+    + pause_state(node: MissionStateMachineNode)       : bool
+    + resume_state(node: MissionStateMachineNode)      : bool
+  }
+  
+  Node <|-- MissionStateMachineNode
+  MissionStateMachineNode *-- MissionStateMachine
+  MissionStateMachine --> BaseState
+  Idle ....|> BaseState
+  GoToPoint ....|> BaseState
+  OnlineControl ....|> BaseState
+  MapExploring ....|> BaseState
+
+  Idle ..left..> MissionStateMachineNode
+  GoToPoint ..left..> MissionStateMachineNode
+  OnlineControl ..left..> MissionStateMachineNode
+  MapExploring ..left..> MissionStateMachineNode
+}
+
+note bottom of BaseState
+  Абстрактный класс, расчитан на
+  принятие self от MissionStateMachine
+  в аргумент node
+end note
+
+note top of Idle
+  Класс-состояние "простаивания"
+  реализует методы абстрактного класса BaseState
+  принимет в качестве аргумента объект, который
+  обладает свойствами rclpy ноды, чтобы использовать
+  методы create.subscribe() и create.publisher() для связи с
+  другими нодами
+end note
+
+@enduml
