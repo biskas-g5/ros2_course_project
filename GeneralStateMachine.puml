@@ -2,6 +2,11 @@
 
 package "rclpy"{
   class Node
+
+  class MissionStateMachineNode {
+    - self.RefClass          : MissionStateMachine
+  }
+
 }
 
 
@@ -9,12 +14,9 @@ package "orchestrator" {
 
   class MissionStateMachine {
     - self._current_state       : BaseState
+    - self.parent
 
     + HandleStates()
-  }
-
-  class MissionStateMachineNode {
-    - self.RefClass          : MissionStateMachine
   }
 
   abstract class BaseState <<abstract>> {
@@ -73,10 +75,10 @@ package "orchestrator" {
   OnlineControl ....|> BaseState
   MapExploring ....|> BaseState
 
-  Idle ..left..> MissionStateMachine
-  GoToPoint ..left..> MissionStateMachine
-  OnlineControl ..left..> MissionStateMachine
-  MapExploring ..left..> MissionStateMachine
+  Idle ..left..> MissionStateMachineNode
+  GoToPoint ..left..> MissionStateMachineNode
+  OnlineControl ..left..> MissionStateMachineNode
+  MapExploring ..left..> MissionStateMachineNode
 }
 
 note bottom of BaseState
