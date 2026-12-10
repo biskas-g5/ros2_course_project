@@ -93,8 +93,7 @@ distance_sensors_controller -up-> [sensor_state_reporter] : /distance_sen_vals
 MissionStateMachine <-up- [sensor_state_reporter] : /sensor_states
 MissionStateMachine -down-> [external_control] : /robot_report
 MissionStateMachine <-down- [external_control] : /robot_control
-
-display_controller <- MissionStateMachine : /display_data
+MissionStateMachine -up-> display_controller : /display_data
 MissionStateMachine -up-> base_devices_controller : /base_device_ctrl
 
 external_control <-down- robot_control : /robot_ctrl
