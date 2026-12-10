@@ -34,37 +34,37 @@ package "orchestrator" {
   class Idle {
     -state_completion_step: [int, int] 
 
-    + start_state(node: MissionStateMachineNode)       : bool
-    + stop_state(node: MissionStateMachineNode)        : bool
-    + pause_state(node: MissionStateMachineNode)       : bool
-    + resume_state(node: MissionStateMachineNode)      : bool
+    + start_state()       : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
   }
 
   class GoToPoint {
     -state_completion_step: [int, int]
 
-    + start_state(node: MissionStateMachineNode)       : bool
-    + stop_state(node: MissionStateMachineNode)        : bool
-    + pause_state(node: MissionStateMachineNode)       : bool
-    + resume_state(node: MissionStateMachineNode)      : bool
+    + start_state()       : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
   }
 
   class OnlineControl {
     -state_completion_step: [int, int]
 
-    + start_state(node: MissionStateMachineNode)       : bool
-    + stop_state(node: MissionStateMachineNode)        : bool
-    + pause_state(node: MissionStateMachineNode)       : bool
-    + resume_state(node: MissionStateMachineNode)      : bool
+    + start_state()       : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
   }
 
   class MapExploring {
     -state_completion_step: [int, int]
 
-    + start_state(node: MissionStateMachineNode)       : bool
-    + stop_state(node: MissionStateMachineNode)        : bool
-    + pause_state(node: MissionStateMachineNode)       : bool
-    + resume_state(node: MissionStateMachineNode)      : bool
+    + start_state()       : bool
+    + stop_state()        : bool
+    + pause_state()       : bool
+    + resume_state()      : bool
   }
   
   Node <|-- MissionStateMachineNode
