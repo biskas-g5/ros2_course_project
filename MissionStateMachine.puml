@@ -5,7 +5,7 @@ package "ROS2"{
     class Node
   }
   class MissionStateMachineNode {
-    - self.RefClass          : MissionStateMachine
+    - RefClass: MissionStateMachine
   }
 }
 
@@ -14,8 +14,8 @@ package "ROS2"{
 package "orchestrator" {
 
   class MissionStateMachine {
-    - self._current_state       : BaseState
-    - self.parent
+    - _current_state       : BaseState
+    - parent               : MissionStateMachine
 
     + HandleStates()
   }

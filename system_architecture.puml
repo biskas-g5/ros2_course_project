@@ -97,6 +97,8 @@ MissionStateMachine <-down- [external_control] : /robot_control
 MissionStateMachine -up-> display_controller : /display_data
 MissionStateMachine -up-> base_devices_controller : /base_device_ctrl
 MissionStateMachine <-left- nav2 : /cmd_vel_navx
+MissionStateMachine <-left- lidar_controller : /scan\nsensor_msgs/msg/LaserScan
+MissionStateMachine <-left- distance_sensors_controller : /distances
 MissionStateMachine -up-> chassis_controller : /cmd_vel
 
 external_control <-down- robot_control : /robot_ctrl

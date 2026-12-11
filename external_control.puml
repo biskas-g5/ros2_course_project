@@ -9,7 +9,23 @@ package "ROS2"{
   }
 }
 
+package "connector"{
+  class ControlPackage{
+    + 
 
+  }
+
+  class ReportPackage{
+    + SenStates
+    + SenVals
+    + CurrentTskProgress
+    + map
+    + costmap
+    + path
+
+    + 
+  }
+}
 
 
 @enduml
