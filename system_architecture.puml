@@ -24,8 +24,6 @@ package "robot" {
         package "Nav2" as nav2 {
         }
     }
-
-    [current_vecktor_resolver]
     [sensor_state_reporter]
     [MissionStateMachine]
     [external_control]
@@ -35,6 +33,11 @@ package "control device" {
     [robot_control]
     [graph_node]
 }
+
+note top of state_publisher
+    Нода для описания кинематики и 
+    положения лидара робота
+end note
 
 note bottom of base_devices_controller
     Осуществляет управление
@@ -50,9 +53,10 @@ note top of "Additional devices"
 end note
 
 note top of "sensor_state_reporter"
-    Докладчик для опроса датчиков
-    внутренних и внешних состояний
-    робота
+    Докладчик для сбора и получения простых состояний
+    датчиков, например их статус, количество записей
+    и состояние простых логических датчиков и устройств (например 
+    концевиков или фар)
 end note
 
 note bottom of "external_control"
@@ -62,8 +66,8 @@ note bottom of "external_control"
 end note
 
 ' Одометрия и системы координат
-chassis_controller -down-> ekf : /odometry_vecktors\nnav_msgs/msg/Odometry
-base_devices_controller -down-> ekf : /imu_vecktors\nsensor_msgs/msg/Imu
+chassis_controller -down-> ekf : /odometry_vectors\nnav_msgs/msg/Odometry
+base_devices_controller -down-> ekf : /imu_vectors\nsensor_msgs/msg/Imu
 
 ekf --> nav2 : /odometry/filtered\nnav_msgs/msg/Odometry
 ekf --> nav2 : /tf\nodom → base_link
@@ -79,12 +83,9 @@ lidar_controller --> nav2 : /scan\nsensor_msgs/msg/LaserScan
 
 ' Цель навигации и команды шасси
 MissionStateMachine <-up-> nav2 : action NavigateToPose\nцель / обратная связь / результат
-nav2 --> [current_vecktor_resolver] : /cmd_vel_nav\nкоманда скорости корпуса
-[current_vecktor_resolver] -up-> [chassis_controller] : /chassis_trgt_vecktor
-
 ' Состояние робота и внешнее управление
-base_devices_controller -up-> [sensor_state_reporter] : /device_states**
-case_state_controller -up--> [sensor_state_reporter] : /case_states**
+base_devices_controller -up-> [sensor_state_reporter] : /base_devices_vals
+case_state_controller -up--> [sensor_state_reporter] : /case_states
 battery_status_controller -up-> [sensor_state_reporter] : /battery_state
 
 line_sensor_controller -up--> [sensor_state_reporter] : /line_sen_vals
@@ -95,6 +96,8 @@ MissionStateMachine -down-> [external_control] : /robot_report
 MissionStateMachine <-down- [external_control] : /robot_control
 MissionStateMachine -up-> display_controller : /display_data
 MissionStateMachine -up-> base_devices_controller : /base_device_ctrl
+MissionStateMachine <-left- nav2 : /cmd_vel_navx
+MissionStateMachine -up-> chassis_controller : /cmd_vel
 
 external_control <-down- robot_control : /robot_ctrl
 external_control -down-> graph_node : /telemetry
