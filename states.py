@@ -1,11 +1,23 @@
 import rclpy
 from rclpy.node import Node
 from rclpy.executors import ExternalShutdownException
+from rclpy.publisher import Publisher
+from rclpy.subscription import Subscription
+from rclpy.timer import Timer
+from geometry_msgs.msg import PoseStamped, PoseWithCovarianceStamped
+import MissionStateMachineNode
+
 from abc import ABC, abstractmethod
 
+
+
+
 class BaseState(ABC):
-    def __init__(self):
-        self.state_completion_step: tuple[int, int]
+    def __init__(self) -> None:
+        self.state_completion_step: tuple[int, int] = (0, 0)
+        self._publishers: dict[str, Publisher] = {}   # ключ = топик
+        self._subscriptions: list[Subscription] = []
+        self._timers: list[Timer] = []
 
     @abstractmethod
     def start_state(self, node: MissionStateMachineNode) -> bool:
@@ -22,6 +34,36 @@ class BaseState(ABC):
     @abstractmethod
     def resume_state(self, node: MissionStateMachineNode) -> bool:
         pass
+
+    # ---- создание ----
+    def add_publisher(self, node, msg_type, topic: str, qos=10) -> Publisher:
+        if topic in self._publishers:          # повторный start не плодит дублей
+            return self._publishers[topic]
+        pub = node.create_publisher(msg_type, topic, qos)
+        self._publishers[topic] = pub
+        return pub
+
+    def add_subscription(self, node, msg_type, topic: str, callback, qos=10) -> Subscription:
+        sub = node.create_subscription(msg_type, topic, callback, qos)
+        self._subscriptions.append(sub)
+        return sub
+
+    def add_timer(self, node, period_sec: float, callback) -> Timer:
+        timer = node.create_timer(period_sec, callback)
+        self._timers.append(timer)
+        return timer
+
+    # ---- уничтожение ----
+    def release_ros_entities(self, node) -> None:
+        for t in self._timers:
+            node.destroy_timer(t)
+        for s in self._subscriptions:
+            node.destroy_subscription(s)
+        for p in self._publishers.values():
+            node.destroy_publisher(p)
+        self._timers.clear()
+        self._subscriptions.clear()
+        self._publishers.clear()
 
 class IdleState(BaseState):
     def start_state(self, node: MissionStateMachineNode) -> bool:
@@ -92,21 +134,6 @@ class MapExploringState(BaseState):
 
         return True
 
-class MissionStateMachine():
-    def __init__(self, node: MissionStateMachineNode, initial_state: BaseState):
-        self._current_state: BaseState
-        self._parent: MissionStateMachineNode = node
-        
-    def HandleStates(self):
-        pass
-
-class MissionStateMachineNode(Node):
-    def __init__(self):
-        super().__init__('mission_state_machine')
-        self.get_logger().info('Mission State Machine Node has been started.')
-        self.mission_state_machine = MissionStateMachine(self, states["idle"])
-
-
 states = {
     "idle": IdleState(),
     "go_to_point": GoToPointState(),
@@ -117,18 +144,4 @@ states = {
 
 
 
-def main(args=None):
-    rclpy.init(args=args)
-    node = MissionStateMachineNode()
 
-    try:
-        rclpy.spin(node)
-    except (KeyboardInterrupt, ExternalShutdownException):
-        pass
-    finally:
-        node.destroy_node()
-        rclpy.try_shutdown()
-
-
-if __name__ == '__main__':
-    main()
