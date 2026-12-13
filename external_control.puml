@@ -1,0 +1,31 @@
+@startuml sensor_state_reporter
+
+package "ROS2"{
+  package "rclpy"{
+    class Node
+  }
+  class MissionStateMachineNode {
+    - self.RefClass          : MissionStateMachine
+  }
+}
+
+package "connector"{
+  class ControlPackage{
+    + 
+
+  }
+
+  class ReportPackage{
+    + SenStates
+    + SenVals
+    + CurrentTskProgress
+    + map
+    + costmap
+    + path
+
+    + 
+  }
+}
+
+
+@enduml

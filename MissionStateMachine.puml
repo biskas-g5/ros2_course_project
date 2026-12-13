@@ -1,20 +1,21 @@
 @startuml MissionStateMachine_Classes_Full
 
-package "rclpy"{
-  class Node
-
-  class MissionStateMachineNode {
-    - self.RefClass          : MissionStateMachine
+package "ROS2"{
+  package "rclpy"{
+    class Node
   }
-
+  class MissionStateMachineNode {
+    - RefClass: MissionStateMachine
+  }
 }
+
 
 
 package "orchestrator" {
 
   class MissionStateMachine {
-    - self._current_state       : BaseState
-    - self.parent
+    - _current_state       : BaseState
+    - parent               : MissionStateMachine
 
     + HandleStates()
   }
