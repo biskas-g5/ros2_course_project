@@ -1,0 +1,14 @@
+[0.166s] Invoking command in '/workspace/src/mission_state_machine': PYTEST_ADDOPTS=--tb=short --junit-xml=/workspace/build/mission_state_machine/pytest.xml --junit-prefix=mission_state_machine -o cache_dir=/workspace/build/mission_state_machine/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[0.411s] [1m============================= test session starts ==============================[0m
+[0.412s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[0.414s] cachedir: /workspace/build/mission_state_machine/.pytest_cache
+[0.414s] rootdir: /workspace/src/mission_state_machine
+[0.414s] plugins: ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.12, ament-xmllint-0.17.5, typeguard-4.1.5, colcon-core-0.21.3
+[0.878s] [1mcollecting ... [0m[1m
+[0.878s] collected 10 items                                                             [0m
+[0.879s] 
+[3.595s] test/test_mission.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                          [100%][0m
+[3.595s] 
+[3.595s] ---- generated xml file: /workspace/build/mission_state_machine/pytest.xml -----
+[3.596s] [32m============================== [32m[1m10 passed[0m[32m in 3.18s[0m[32m ==============================[0m
+[3.800s] Invoked command in '/workspace/src/mission_state_machine' returned '0': PYTEST_ADDOPTS=--tb=short --junit-xml=/workspace/build/mission_state_machine/pytest.xml --junit-prefix=mission_state_machine -o cache_dir=/workspace/build/mission_state_machine/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest

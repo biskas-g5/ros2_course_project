@@ -1,0 +1,1 @@
+/workspace/build/mission_interfaces/rosidl_generator_cpp/mission_interfaces/msg/detail/robot_report__type_support.hpp

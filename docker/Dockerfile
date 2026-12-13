@@ -8,6 +8,10 @@ RUN apt-get update \
         ros-jazzy-ros2-controllers \
         ros-jazzy-xacro \
         ros-jazzy-robot-state-publisher \
+        ros-jazzy-rosidl-default-generators \
+        ros-jazzy-nav2-msgs \
+        ros-jazzy-ros2launch \
+        python3-pytest \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 

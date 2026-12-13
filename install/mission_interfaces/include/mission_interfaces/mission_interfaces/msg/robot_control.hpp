@@ -1,0 +1,1 @@
+/workspace/build/mission_interfaces/rosidl_generator_cpp/mission_interfaces/msg/robot_control.hpp

@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mission_interfaces/msg/RobotControl.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+#include "geometry_msgs/msg/Twist.idl"
+#include "mission_interfaces/msg/BaseDeviceControl.idl"
+
+module mission_interfaces {
+  module msg {
+    module RobotControl_Constants {
+      const uint8 IDLE = 0;
+      const uint8 GO_TO_POINT = 1;
+      const uint8 ONLINE_CONTROL = 2;
+      const uint8 MAP_EXPLORING = 3;
+      const uint8 PAUSE = 4;
+      const uint8 RESUME = 5;
+      const uint8 VELOCITY = 6;
+      const uint8 STOP = 7;
+      const uint8 BASE_DEVICE = 8;
+    };
+    struct RobotControl {
+      uint8 command;
+
+      geometry_msgs::msg::PoseStamped goal;
+
+      geometry_msgs::msg::Twist velocity;
+
+      mission_interfaces::msg::BaseDeviceControl base_device;
+    };
+  };
+};

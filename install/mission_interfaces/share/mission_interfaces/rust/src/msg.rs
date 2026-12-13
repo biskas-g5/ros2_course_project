@@ -1,0 +1,1 @@
+/workspace/build/mission_interfaces/rosidl_generator_rs/mission_interfaces/rust/src/msg.rs

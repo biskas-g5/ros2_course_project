@@ -1,0 +1,9 @@
+source;share/mission_state_machine/hook/pythonpath.ps1
+source;share/mission_state_machine/hook/pythonpath.dsv
+source;share/mission_state_machine/hook/pythonpath.sh
+source;share/mission_state_machine/hook/ament_prefix_path.ps1
+source;share/mission_state_machine/hook/ament_prefix_path.dsv
+source;share/mission_state_machine/hook/ament_prefix_path.sh
+source;../../build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.ps1
+source;../../build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.dsv
+source;../../build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.sh

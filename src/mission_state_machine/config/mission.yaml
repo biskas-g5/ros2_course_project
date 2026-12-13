@@ -1,0 +1,17 @@
+mission_state_machine:
+  ros__parameters:
+    loop_hz: 30.0
+    report_hz: 10.0
+    sensor_timeout: 0.6
+    velocity_timeout: 0.3
+    nav_timeout: 5.0
+    stop_distance: 0.45
+    scan_half_angle_deg: 30.0
+    scan_forward_deg: 0.0
+    front_indices: [-1]  # -1 = все дальномеры
+    require_scan: true
+    require_distances: true
+    max_linear: 0.3
+    max_angular: 0.8
+    nav_stamped: false
+    goal_frame: map

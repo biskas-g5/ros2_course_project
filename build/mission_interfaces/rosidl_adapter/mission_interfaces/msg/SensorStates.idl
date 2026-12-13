@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mission_interfaces/msg/SensorStates.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/BatteryState.idl"
+#include "std_msgs/msg/Header.idl"
+
+module mission_interfaces {
+  module msg {
+    struct SensorStates {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "False if any required lid switch is missing or stale.")
+      boolean lid_valid;
+
+      @verbatim (language="comment", text=
+        "True if any lid switch reports open.")
+      boolean lid_open;
+
+      sensor_msgs::msg::BatteryState battery;
+
+      @verbatim (language="comment", text=
+        "Measured wheel angular velocities, in rad/s, in chassis order.")
+      sequence<float> motor_speeds;
+
+      sequence<string> device_names;
+
+      sequence<boolean> device_states;
+
+      sequence<string> faults;
+    };
+  };
+};

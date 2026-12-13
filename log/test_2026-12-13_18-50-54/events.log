@@ -1,0 +1,41 @@
+[0.000000] (-) TimerEvent: {}
+[0.000617] (mission_state_machine) JobQueued: {'identifier': 'mission_state_machine', 'dependencies': OrderedDict({'mission_interfaces': '/workspace/install/mission_interfaces', 'mission_state_machine': '/workspace/install/mission_state_machine'})}
+[0.000670] (mission_state_machine) JobStarted: {'identifier': 'mission_state_machine'}
+[0.099865] (-) TimerEvent: {}
+[0.164696] (mission_state_machine) Command: {'cmd': ['/usr/bin/python3', '-m', 'pytest'], 'cwd': '/workspace/src/mission_state_machine', 'env': OrderedDict({'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '7b061ff8b7a3', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/install/mission_interfaces/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/mujoco_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'MUJOCO_GL': 'glfw', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.Xauthority', 'AMENT_PREFIX_PATH': '/workspace/install/mission_state_machine:/workspace/install/mission_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/mission_state_machine', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/build/mission_state_machine:/workspace/install/mission_state_machine/lib/python3.12/site-packages:/workspace/install/mission_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/install/mission_interfaces:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'PYTHONDONTWRITEBYTECODE': '1', 'PYTEST_ADDOPTS': '--tb=short --junit-xml=/workspace/build/mission_state_machine/pytest.xml --junit-prefix=mission_state_machine -o cache_dir=/workspace/build/mission_state_machine/.pytest_cache'}), 'shell': False}
+[0.199949] (-) TimerEvent: {}
+[0.300174] (-) TimerEvent: {}
+[0.400666] (-) TimerEvent: {}
+[0.417885] (mission_state_machine) StdoutLine: {'line': b'\x1b[1m============================= test session starts ==============================\x1b[0m\n'}
+[0.418130] (mission_state_machine) StdoutLine: {'line': b'platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0\n'}
+[0.420531] (mission_state_machine) StdoutLine: {'line': b'cachedir: /workspace/build/mission_state_machine/.pytest_cache\n'}
+[0.420726] (mission_state_machine) StdoutLine: {'line': b'rootdir: /workspace/src/mission_state_machine\n'}
+[0.420837] (mission_state_machine) StdoutLine: {'line': b'plugins: ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.12, ament-xmllint-0.17.5, typeguard-4.1.5, colcon-core-0.21.3\n'}
+[0.500994] (-) TimerEvent: {}
+[0.601494] (-) TimerEvent: {}
+[0.701786] (-) TimerEvent: {}
+[0.801990] (-) TimerEvent: {}
+[0.902201] (-) TimerEvent: {}
+[0.954334] (mission_state_machine) StdoutLine: {'line': b'\x1b[1mcollecting ... \x1b[0m\x1b[1m\n'}
+[0.958436] (mission_state_machine) StdoutLine: {'line': b'collecting 0 items / 1 error                                                   \x1b[0m\x1b[1m\n'}
+[0.958611] (mission_state_machine) StdoutLine: {'line': b'collected 0 items / 1 error                                                    \x1b[0m\n'}
+[0.981773] (mission_state_machine) StdoutLine: {'line': b'\n'}
+[0.982078] (mission_state_machine) StdoutLine: {'line': b'==================================== ERRORS ====================================\n'}
+[0.982236] (mission_state_machine) StdoutLine: {'line': b'\x1b[31m\x1b[1m____________________ ERROR collecting test/test_mission.py _____________________\x1b[0m\n'}
+[0.982350] (mission_state_machine) StdoutLine: {'line': b"\x1b[31mImportError while importing test module '/workspace/src/mission_state_machine/test/test_mission.py'.\n"}
+[0.982445] (mission_state_machine) StdoutLine: {'line': b'Hint: make sure your test modules/packages have valid Python names.\n'}
+[0.982522] (mission_state_machine) StdoutLine: {'line': b'Traceback:\n'}
+[0.982596] (mission_state_machine) StdoutLine: {'line': b'/usr/lib/python3.12/importlib/__init__.py:90: in import_module\n'}
+[0.982671] (mission_state_machine) StdoutLine: {'line': b'    return _bootstrap._gcd_import(name[level:], package, level)\n'}
+[0.982743] (mission_state_machine) StdoutLine: {'line': b'test/test_mission.py:21: in <module>\n'}
+[0.982814] (mission_state_machine) StdoutLine: {'line': b'    from src.mission_state_machine.mission_state_machine.rosnode import MissionStateMachineNode\n'}
+[0.982886] (mission_state_machine) StdoutLine: {'line': b"E   ModuleNotFoundError: No module named 'src'\x1b[0m\n"}
+[0.982957] (mission_state_machine) StdoutLine: {'line': b'---- generated xml file: /workspace/build/mission_state_machine/pytest.xml -----\n'}
+[0.983028] (mission_state_machine) StdoutLine: {'line': b'\x1b[36m\x1b[1m=========================== short test summary info ============================\x1b[0m\n'}
+[0.983101] (mission_state_machine) StdoutLine: {'line': b'\x1b[31mERROR\x1b[0m test/test_mission.py\n'}
+[0.983173] (mission_state_machine) StdoutLine: {'line': b'!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n'}
+[0.983246] (mission_state_machine) StdoutLine: {'line': b'\x1b[31m=============================== \x1b[31m\x1b[1m1 error\x1b[0m\x1b[31m in 0.56s\x1b[0m\x1b[31m ===============================\x1b[0m\n'}
+[1.002299] (-) TimerEvent: {}
+[1.054393] (mission_state_machine) CommandEnded: {'returncode': 2}
+[1.054649] (mission_state_machine) JobEnded: {'identifier': 'mission_state_machine', 'rc': 2}
+[1.064846] (-) EventReactorShutdown: {}

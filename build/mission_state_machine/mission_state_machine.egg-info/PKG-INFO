@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: mission-state-machine
+Version: 0.1.0
+Summary: ROS 2 mobile robot mission state machine.
+Maintainer: Robot team
+Maintainer-email: maintainer@example.org
+License: Proprietary
+Provides-Extra: test

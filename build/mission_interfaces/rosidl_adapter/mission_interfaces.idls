@@ -1,0 +1,5 @@
+/workspace/build/mission_interfaces/rosidl_adapter/mission_interfaces:msg/BaseDeviceControl.idl
+/workspace/build/mission_interfaces/rosidl_adapter/mission_interfaces:msg/RobotControl.idl
+/workspace/build/mission_interfaces/rosidl_adapter/mission_interfaces:msg/SensorStates.idl
+/workspace/build/mission_interfaces/rosidl_adapter/mission_interfaces:msg/DisplayData.idl
+/workspace/build/mission_interfaces/rosidl_adapter/mission_interfaces:msg/RobotReport.idl

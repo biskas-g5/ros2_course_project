@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating mission_state_machine.egg-info
+writing mission_state_machine.egg-info/PKG-INFO
+writing dependency_links to mission_state_machine.egg-info/dependency_links.txt
+writing entry points to mission_state_machine.egg-info/entry_points.txt
+writing requirements to mission_state_machine.egg-info/requires.txt
+writing top-level names to mission_state_machine.egg-info/top_level.txt
+writing manifest file 'mission_state_machine.egg-info/SOURCES.txt'
+reading manifest file 'mission_state_machine.egg-info/SOURCES.txt'
+writing manifest file 'mission_state_machine.egg-info/SOURCES.txt'
+running build_ext
+Creating /workspace/install/mission_state_machine/lib/python3.12/site-packages/mission-state-machine.egg-link (link to .)
+Installing mission_state_machine script to /workspace/install/mission_state_machine/lib/mission_state_machine
+
+Installed /workspace/build/mission_state_machine
+running symlink_data
+creating /workspace/install/mission_state_machine/share/ament_index
+creating /workspace/install/mission_state_machine/share/ament_index/resource_index
+creating /workspace/install/mission_state_machine/share/ament_index/resource_index/packages
+symbolically linking /workspace/build/mission_state_machine/resource/mission_state_machine -> /workspace/install/mission_state_machine/share/ament_index/resource_index/packages
+symbolically linking /workspace/build/mission_state_machine/package.xml -> /workspace/install/mission_state_machine/share/mission_state_machine
+creating /workspace/install/mission_state_machine/share/mission_state_machine/launch
+symbolically linking /workspace/build/mission_state_machine/launch/mission.launch.py -> /workspace/install/mission_state_machine/share/mission_state_machine/launch
+creating /workspace/install/mission_state_machine/share/mission_state_machine/config
+symbolically linking /workspace/build/mission_state_machine/config/mission.yaml -> /workspace/install/mission_state_machine/share/mission_state_machine/config

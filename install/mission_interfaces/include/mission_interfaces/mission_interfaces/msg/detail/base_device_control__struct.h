@@ -1,0 +1,1 @@
+/workspace/build/mission_interfaces/rosidl_generator_c/mission_interfaces/msg/detail/base_device_control__struct.h

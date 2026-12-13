@@ -1,0 +1,1 @@
+/workspace/build/mission_interfaces/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_introspection_c.h

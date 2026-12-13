@@ -84,12 +84,12 @@ lidar_controller --> nav2 : /scan\nsensor_msgs/msg/LaserScan
 ' Цель навигации и команды шасси
 MissionStateMachine <-up-> nav2 : action NavigateToPose\nцель / обратная связь / результат
 ' Состояние робота и внешнее управление
-base_devices_controller -up-> [sensor_state_reporter] : /base_devices_vals
+base_devices_controller -up-> [sensor_state_reporter] : /base_devices_states
 case_state_controller -up--> [sensor_state_reporter] : /case_states
 battery_status_controller -up-> [sensor_state_reporter] : /battery_state
 
-line_sensor_controller -up--> [sensor_state_reporter] : /line_sen_vals
-distance_sensors_controller -up-> [sensor_state_reporter] : /distance_sen_vals
+line_sensor_controller -up--> [sensor_state_reporter] : /line_sen_state
+distance_sensors_controller -up-> [sensor_state_reporter] : /distance_sen_state
 
 MissionStateMachine <-up- [sensor_state_reporter] : /sensor_states
 MissionStateMachine -down-> [external_control] : /robot_report
@@ -97,9 +97,12 @@ MissionStateMachine <-down- [external_control] : /robot_control
 MissionStateMachine -up-> display_controller : /display_data
 MissionStateMachine -up-> base_devices_controller : /base_device_ctrl
 MissionStateMachine <-left- nav2 : /cmd_vel_navx
-MissionStateMachine <-left- lidar_controller : /scan\nsensor_msgs/msg/LaserScan
-MissionStateMachine <-left- distance_sensors_controller : /distances
-MissionStateMachine -up-> chassis_controller : /cmd_vel
+MissionStateMachine <--left-- lidar_controller : /scan\nsensor_msgs/msg/LaserScan
+MissionStateMachine <--left-- distance_sensors_controller : /distances
+MissionStateMachine --up--> chassis_controller : /cmd_vel
+MissionStateMachine <-- line_sensor_controller : /line_sen_vals
+MissionStateMachine <-- base_devices_controller : /imu_vectors \nsensor_msgs/msg/Imu
+MissionStateMachine <-- chassis_controller : /odometry_vectors \nnav_msgs/msg/Odometry
 
 external_control <-down- robot_control : /robot_ctrl
 external_control -down-> graph_node : /telemetry

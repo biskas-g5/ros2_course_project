@@ -1,0 +1,457 @@
+[0.000000] (-) TimerEvent: {}
+[0.000510] (mission_interfaces) JobQueued: {'identifier': 'mission_interfaces', 'dependencies': OrderedDict()}
+[0.000570] (mission_state_machine) JobQueued: {'identifier': 'mission_state_machine', 'dependencies': OrderedDict({'mission_interfaces': '/workspace/install/mission_interfaces'})}
+[0.000639] (mission_interfaces) JobStarted: {'identifier': 'mission_interfaces'}
+[0.007729] (mission_interfaces) JobProgress: {'identifier': 'mission_interfaces', 'progress': 'cmake'}
+[0.008107] (mission_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/workspace/src/mission_interfaces', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/workspace/install/mission_interfaces'], 'cwd': '/workspace/build/mission_interfaces', 'env': OrderedDict({'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '7b061ff8b7a3', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/mujoco_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'MUJOCO_GL': 'glfw', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.Xauthority', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/mission_interfaces', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.055679] (mission_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099746] (-) TimerEvent: {}
+[0.103400] (mission_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.117137] (mission_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.191159] (mission_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.198450] (mission_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.198695] (mission_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.199011] (mission_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.199796] (-) TimerEvent: {}
+[0.206789] (mission_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.289519] (mission_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.297757] (mission_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.297990] (mission_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.298420] (mission_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.299861] (-) TimerEvent: {}
+[0.301655] (mission_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.399964] (-) TimerEvent: {}
+[0.406919] (mission_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.470942] (mission_interfaces) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.500066] (-) TimerEvent: {}
+[0.504865] (mission_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.510428] (mission_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.560567] (mission_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600161] (-) TimerEvent: {}
+[0.605895] (mission_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.609260] (mission_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.643406] (mission_interfaces) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.659032] (mission_interfaces) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.693876] (mission_interfaces) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.700230] (-) TimerEvent: {}
+[0.800467] (-) TimerEvent: {}
+[0.900746] (-) TimerEvent: {}
+[1.000972] (-) TimerEvent: {}
+[1.101201] (-) TimerEvent: {}
+[1.201427] (-) TimerEvent: {}
+[1.226635] (mission_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.301513] (-) TimerEvent: {}
+[1.401727] (-) TimerEvent: {}
+[1.501968] (-) TimerEvent: {}
+[1.602193] (-) TimerEvent: {}
+[1.638005] (mission_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.702283] (-) TimerEvent: {}
+[1.802511] (-) TimerEvent: {}
+[1.902738] (-) TimerEvent: {}
+[2.002949] (-) TimerEvent: {}
+[2.103174] (-) TimerEvent: {}
+[2.176670] (mission_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.179648] (mission_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[2.203209] (-) TimerEvent: {}
+[2.279326] (mission_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[2.303311] (-) TimerEvent: {}
+[2.403567] (-) TimerEvent: {}
+[2.503836] (-) TimerEvent: {}
+[2.604071] (-) TimerEvent: {}
+[2.646850] (mission_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[2.704171] (-) TimerEvent: {}
+[2.772875] (mission_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[2.784060] (mission_interfaces) StdoutLine: {'line': b'-- Configuring done (2.8s)\n'}
+[2.804214] (-) TimerEvent: {}
+[2.830584] (mission_interfaces) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.841276] (mission_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /workspace/build/mission_interfaces\n'}
+[2.848897] (mission_interfaces) CommandEnded: {'returncode': 0}
+[2.849326] (mission_interfaces) JobProgress: {'identifier': 'mission_interfaces', 'progress': 'build'}
+[2.849935] (mission_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/build/mission_interfaces', '--', '-j12', '-l12'], 'cwd': '/workspace/build/mission_interfaces', 'env': OrderedDict({'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '7b061ff8b7a3', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/mujoco_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'MUJOCO_GL': 'glfw', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.Xauthority', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/mission_interfaces', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.899955] (mission_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[2.900203] (mission_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[2.904298] (-) TimerEvent: {}
+[2.908844] (mission_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_symlink_mission_interfaces\n'}
+[3.004378] (-) TimerEvent: {}
+[3.074093] (mission_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[3.074961] (mission_interfaces) StdoutLine: {'line': b'creating mission_interfaces.egg-info\n'}
+[3.088233] (mission_interfaces) StdoutLine: {'line': b'writing mission_interfaces.egg-info/PKG-INFO\n'}
+[3.088495] (mission_interfaces) StdoutLine: {'line': b'writing dependency_links to mission_interfaces.egg-info/dependency_links.txt\n'}
+[3.088703] (mission_interfaces) StdoutLine: {'line': b'writing top-level names to mission_interfaces.egg-info/top_level.txt\n'}
+[3.088844] (mission_interfaces) StdoutLine: {'line': b"writing manifest file 'mission_interfaces.egg-info/SOURCES.txt'\n"}
+[3.104472] (-) TimerEvent: {}
+[3.126572] (mission_interfaces) StdoutLine: {'line': b"reading manifest file 'mission_interfaces.egg-info/SOURCES.txt'\n"}
+[3.127061] (mission_interfaces) StdoutLine: {'line': b"writing manifest file 'mission_interfaces.egg-info/SOURCES.txt'\n"}
+[3.150925] (mission_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_mission_interfaces_egg\n'}
+[3.204578] (-) TimerEvent: {}
+[3.216112] (mission_interfaces) StdoutLine: {'line': b'[  2%] Built target mission_interfaces__rosidl_generator_type_description\n'}
+[3.232041] (mission_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.244140] (mission_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.246518] (mission_interfaces) StdoutLine: {'line': b'[  5%] Built target mission_interfaces__rs\n'}
+[3.304659] (-) TimerEvent: {}
+[3.404870] (-) TimerEvent: {}
+[3.505089] (-) TimerEvent: {}
+[3.605329] (-) TimerEvent: {}
+[3.651556] (mission_interfaces) StdoutLine: {'line': b'[  5%] Built target mission_interfaces__cpp\n'}
+[3.705426] (-) TimerEvent: {}
+[3.725746] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/sensor_states__type_support.c.o\x1b[0m\n'}
+[3.726613] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/base_device_control__type_support.c.o\x1b[0m\n'}
+[3.726780] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/base_device_control__functions.c.o\x1b[0m\n'}
+[3.727008] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_control__description.c.o\x1b[0m\n'}
+[3.727149] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/base_device_control__description.c.o\x1b[0m\n'}
+[3.727294] (mission_interfaces) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/sensor_states__functions.c.o\x1b[0m\n'}
+[3.727604] (mission_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/display_data__functions.c.o\x1b[0m\n'}
+[3.727726] (mission_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/sensor_states__description.c.o\x1b[0m\n'}
+[3.727906] (mission_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_control__type_support.c.o\x1b[0m\n'}
+[3.728026] (mission_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_control__functions.c.o\x1b[0m\n'}
+[3.728130] (mission_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/display_data__description.c.o\x1b[0m\n'}
+[3.728239] (mission_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/display_data__type_support.c.o\x1b[0m\n'}
+[3.769264] (mission_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_report__description.c.o\x1b[0m\n'}
+[3.772932] (mission_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_report__functions.c.o\x1b[0m\n'}
+[3.773237] (mission_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mission_interfaces/msg/detail/robot_report__type_support.c.o\x1b[0m\n'}
+[3.805533] (-) TimerEvent: {}
+[3.827451] (mission_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32m\x1b[1mLinking C shared library libmission_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[3.868392] (mission_interfaces) StdoutLine: {'line': b'[ 26%] Built target mission_interfaces__rosidl_generator_c\n'}
+[3.878756] (mission_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.878976] (mission_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.879061] (mission_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.879128] (mission_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.879208] (mission_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.879272] (mission_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.905628] (-) TimerEvent: {}
+[4.005899] (-) TimerEvent: {}
+[4.106157] (-) TimerEvent: {}
+[4.206401] (-) TimerEvent: {}
+[4.250305] (mission_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mission_interfaces/msg/robot_control__type_support.cpp.o\x1b[0m\n'}
+[4.250583] (mission_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mission_interfaces/msg/sensor_states__type_support.cpp.o\x1b[0m\n'}
+[4.251514] (mission_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mission_interfaces/msg/base_device_control__type_support.cpp.o\x1b[0m\n'}
+[4.251669] (mission_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mission_interfaces/msg/robot_report__type_support.cpp.o\x1b[0m\n'}
+[4.251784] (mission_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mission_interfaces/msg/display_data__type_support.cpp.o\x1b[0m\n'}
+[4.307477] (-) TimerEvent: {}
+[4.328416] (mission_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mission_interfaces/msg/base_device_control__type_support.cpp.o\x1b[0m\n'}
+[4.328722] (mission_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mission_interfaces/msg/robot_control__type_support.cpp.o\x1b[0m\n'}
+[4.330332] (mission_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mission_interfaces/msg/display_data__type_support.cpp.o\x1b[0m\n'}
+[4.330683] (mission_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX shared library libmission_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[4.336556] (mission_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mission_interfaces/msg/sensor_states__type_support.cpp.o\x1b[0m\n'}
+[4.336778] (mission_interfaces) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mission_interfaces/msg/robot_report__type_support.cpp.o\x1b[0m\n'}
+[4.340454] (mission_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mission_interfaces/msg/detail/robot_control__type_support.cpp.o\x1b[0m\n'}
+[4.341314] (mission_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mission_interfaces/msg/detail/sensor_states__type_support.cpp.o\x1b[0m\n'}
+[4.341612] (mission_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mission_interfaces/msg/detail/base_device_control__type_support.cpp.o\x1b[0m\n'}
+[4.353337] (mission_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__type_support.c.o\x1b[0m\n'}
+[4.402484] (mission_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_control__type_support.c.o\x1b[0m\n'}
+[4.411881] (-) TimerEvent: {}
+[4.451330] (mission_interfaces) StdoutLine: {'line': b'[ 56%] Built target mission_interfaces__rosidl_typesupport_c\n'}
+[4.468668] (mission_interfaces) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mission_interfaces/msg/detail/display_data__type_support.cpp.o\x1b[0m\n'}
+[4.469193] (mission_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/sensor_states__type_support.c.o\x1b[0m\n'}
+[4.512013] (-) TimerEvent: {}
+[4.557159] (mission_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/display_data__type_support.c.o\x1b[0m\n'}
+[4.612147] (-) TimerEvent: {}
+[4.662233] (mission_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mission_interfaces/msg/detail/base_device_control__type_support_c.cpp.o\x1b[0m\n'}
+[4.666250] (mission_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_report__type_support.c.o\x1b[0m\n'}
+[4.713266] (-) TimerEvent: {}
+[4.755618] (mission_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking C shared library libmission_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.758158] (mission_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mission_interfaces/msg/detail/robot_report__type_support.cpp.o\x1b[0m\n'}
+[4.766210] (mission_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mission_interfaces/msg/detail/sensor_states__type_support_c.cpp.o\x1b[0m\n'}
+[4.767306] (mission_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mission_interfaces/msg/detail/robot_control__type_support_c.cpp.o\x1b[0m\n'}
+[4.772435] (mission_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mission_interfaces/msg/detail/display_data__type_support_c.cpp.o\x1b[0m\n'}
+[4.780966] (mission_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mission_interfaces/msg/detail/dds_fastrtps/base_device_control__type_support.cpp.o\x1b[0m\n'}
+[4.796497] (mission_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libmission_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.806242] (mission_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mission_interfaces/msg/detail/dds_fastrtps/robot_control__type_support.cpp.o\x1b[0m\n'}
+[4.813381] (-) TimerEvent: {}
+[4.820183] (mission_interfaces) StdoutLine: {'line': b'[ 73%] Built target mission_interfaces__rosidl_typesupport_introspection_c\n'}
+[4.839212] (mission_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mission_interfaces/msg/detail/dds_fastrtps/sensor_states__type_support.cpp.o\x1b[0m\n'}
+[4.873219] (mission_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mission_interfaces/msg/detail/dds_fastrtps/display_data__type_support.cpp.o\x1b[0m\n'}
+[4.914255] (-) TimerEvent: {}
+[4.915512] (mission_interfaces) StdoutLine: {'line': b'[ 76%] Built target mission_interfaces__rosidl_typesupport_cpp\n'}
+[4.951234] (mission_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mission_interfaces/msg/detail/dds_fastrtps/robot_report__type_support.cpp.o\x1b[0m\n'}
+[4.972350] (mission_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/mission_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mission_interfaces/msg/detail/robot_report__type_support_c.cpp.o\x1b[0m\n'}
+[5.015239] (-) TimerEvent: {}
+[5.115598] (-) TimerEvent: {}
+[5.215979] (-) TimerEvent: {}
+[5.319028] (-) TimerEvent: {}
+[5.321938] (mission_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library libmission_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.419216] (-) TimerEvent: {}
+[5.474860] (mission_interfaces) StdoutLine: {'line': b'[ 80%] Built target mission_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[5.519313] (-) TimerEvent: {}
+[5.539896] (mission_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library libmission_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[5.607460] (mission_interfaces) StdoutLine: {'line': b'[ 81%] Built target mission_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[5.619408] (-) TimerEvent: {}
+[5.632762] (mission_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking CXX shared library libmission_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.695784] (mission_interfaces) StdoutLine: {'line': b'[ 82%] Built target mission_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[5.714650] (mission_interfaces) StdoutLine: {'line': b'[ 82%] Built target mission_interfaces\n'}
+[5.719474] (-) TimerEvent: {}
+[5.735743] (mission_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.819563] (-) TimerEvent: {}
+[5.919797] (-) TimerEvent: {}
+[6.020036] (-) TimerEvent: {}
+[6.120286] (-) TimerEvent: {}
+[6.220528] (-) TimerEvent: {}
+[6.320799] (-) TimerEvent: {}
+[6.364913] (mission_interfaces) StdoutLine: {'line': b'[ 84%] Built target mission_interfaces__py\n'}
+[6.385625] (mission_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mission_interfaces/msg/_base_device_control_s.c.o\x1b[0m\n'}
+[6.385832] (mission_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mission_interfaces/msg/_robot_report_s.c.o\x1b[0m\n'}
+[6.385926] (mission_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mission_interfaces/msg/_sensor_states_s.c.o\x1b[0m\n'}
+[6.386010] (mission_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mission_interfaces/msg/_robot_control_s.c.o\x1b[0m\n'}
+[6.386094] (mission_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mission_interfaces/msg/_display_data_s.c.o\x1b[0m\n'}
+[6.420908] (-) TimerEvent: {}
+[6.521215] (-) TimerEvent: {}
+[6.541150] (mission_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library libmission_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[6.588344] (mission_interfaces) StdoutLine: {'line': b'[ 92%] Built target mission_interfaces__rosidl_generator_py\n'}
+[6.607048] (mission_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.607259] (mission_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.607373] (mission_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/mission_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.621309] (-) TimerEvent: {}
+[6.706073] (mission_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/mission_interfaces/mission_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.706849] (mission_interfaces) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/mission_interfaces/mission_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.711544] (mission_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/mission_interfaces/mission_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.721408] (-) TimerEvent: {}
+[6.737304] (mission_interfaces) StdoutLine: {'line': b'[100%] Built target mission_interfaces_s__rosidl_typesupport_c\n'}
+[6.737516] (mission_interfaces) StdoutLine: {'line': b'[100%] Built target mission_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[6.744414] (mission_interfaces) StdoutLine: {'line': b'[100%] Built target mission_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[6.757386] (mission_interfaces) CommandEnded: {'returncode': 0}
+[6.757972] (mission_interfaces) JobProgress: {'identifier': 'mission_interfaces', 'progress': 'install'}
+[6.766633] (mission_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/build/mission_interfaces'], 'cwd': '/workspace/build/mission_interfaces', 'env': OrderedDict({'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '7b061ff8b7a3', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/mujoco_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'MUJOCO_GL': 'glfw', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.Xauthority', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/mission_interfaces', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[6.774642] (mission_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.775144] (mission_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.775399] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/ament_index/resource_index/rosidl_interfaces/mission_interfaces\n'}
+[6.784064] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/BaseDeviceControl.json\n'}
+[6.792299] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotControl.json\n'}
+[6.800844] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/SensorStates.json\n'}
+[6.809201] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/DisplayData.json\n'}
+[6.817514] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotReport.json\n'}
+[6.821482] (-) TimerEvent: {}
+[6.827764] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/base_device_control.h\n'}
+[6.836224] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__functions.h\n'}
+[6.844822] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__struct.h\n'}
+[6.854045] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__type_support.h\n'}
+[6.863005] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__functions.h\n'}
+[6.871989] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__struct.h\n'}
+[6.880184] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__type_support.h\n'}
+[6.888794] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__functions.h\n'}
+[6.896984] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__struct.h\n'}
+[6.905121] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__type_support.h\n'}
+[6.912793] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__functions.h\n'}
+[6.921354] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__struct.h\n'}
+[6.921548] (-) TimerEvent: {}
+[6.929413] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__type_support.h\n'}
+[6.937929] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__functions.h\n'}
+[6.946177] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__struct.h\n'}
+[6.955008] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__type_support.h\n'}
+[6.963187] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/display_data.h\n'}
+[6.972128] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/robot_control.h\n'}
+[6.980823] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/robot_report.h\n'}
+[6.989485] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.998642] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/sensor_states.h\n'}
+[7.007202] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/library_path.sh\n'}
+[7.014727] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/library_path.dsv\n'}
+[7.021652] (-) TimerEvent: {}
+[7.023684] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_fastrtps_c.h\n'}
+[7.032408] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__rosidl_typesupport_fastrtps_c.h\n'}
+[7.040515] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__rosidl_typesupport_fastrtps_c.h\n'}
+[7.047826] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__rosidl_typesupport_fastrtps_c.h\n'}
+[7.056402] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__rosidl_typesupport_fastrtps_c.h\n'}
+[7.065047] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[7.073754] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_introspection_c.h\n'}
+[7.081468] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__rosidl_typesupport_introspection_c.h\n'}
+[7.090263] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__rosidl_typesupport_introspection_c.h\n'}
+[7.098830] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__rosidl_typesupport_introspection_c.h\n'}
+[7.107043] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__rosidl_typesupport_introspection_c.h\n'}
+[7.114745] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[7.121737] (-) TimerEvent: {}
+[7.124074] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/base_device_control.hpp\n'}
+[7.132472] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__builder.hpp\n'}
+[7.140117] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__struct.hpp\n'}
+[7.147617] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__traits.hpp\n'}
+[7.155491] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__type_support.hpp\n'}
+[7.163464] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__builder.hpp\n'}
+[7.171151] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__struct.hpp\n'}
+[7.178329] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__traits.hpp\n'}
+[7.185868] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__type_support.hpp\n'}
+[7.193506] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__builder.hpp\n'}
+[7.201251] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__struct.hpp\n'}
+[7.208667] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__traits.hpp\n'}
+[7.215908] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__type_support.hpp\n'}
+[7.221805] (-) TimerEvent: {}
+[7.223619] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__builder.hpp\n'}
+[7.231452] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__struct.hpp\n'}
+[7.239394] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__traits.hpp\n'}
+[7.246954] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__type_support.hpp\n'}
+[7.254982] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__builder.hpp\n'}
+[7.263444] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__struct.hpp\n'}
+[7.271135] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__traits.hpp\n'}
+[7.278298] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__type_support.hpp\n'}
+[7.285892] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/display_data.hpp\n'}
+[7.293426] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/robot_control.hpp\n'}
+[7.301099] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/robot_report.hpp\n'}
+[7.308363] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[7.315590] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/sensor_states.hpp\n'}
+[7.321897] (-) TimerEvent: {}
+[7.324295] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.332731] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.340531] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.348056] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.355884] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[7.363939] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[7.371983] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.379212] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/display_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.386805] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.394785] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/robot_report__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.402741] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/include/mission_interfaces/mission_interfaces/msg/detail/sensor_states__rosidl_typesupport_introspection_cpp.hpp\n'}
+[7.410394] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/pythonpath.sh\n'}
+[7.417882] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/pythonpath.dsv\n'}
+[7.421965] (-) TimerEvent: {}
+[7.427006] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces-0.1.0-py3.12.egg-info/PKG-INFO\n'}
+[7.435142] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt\n'}
+[7.442755] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt\n'}
+[7.449874] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces-0.1.0-py3.12.egg-info/top_level.txt\n'}
+[7.458366] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/__init__.py\n'}
+[7.466585] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[7.473943] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[7.481291] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/_mission_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[7.489088] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_c.so\n'}
+[7.496363] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[7.504160] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[7.511709] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/__init__.py\n'}
+[7.519207] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_base_device_control.py\n'}
+[7.522034] (-) TimerEvent: {}
+[7.527658] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_base_device_control_s.c\n'}
+[7.536098] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_display_data.py\n'}
+[7.543838] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_display_data_s.c\n'}
+[7.552123] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_control.py\n'}
+[7.560002] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_control_s.c\n'}
+[7.568029] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_report.py\n'}
+[7.575664] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_report_s.c\n'}
+[7.583184] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_sensor_states.py\n'}
+[7.591149] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_sensor_states_s.c\n'}
+[7.599351] (mission_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[7.599577] (mission_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[7.599785] (mission_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/mission_interfaces_s__rosidl_typesupport_c.so\n'}
+[7.600105] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/rust/Cargo.toml\n'}
+[7.607928] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/rust/build.rs\n'}
+[7.615595] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/rust/src/lib.rs\n'}
+[7.622114] (-) TimerEvent: {}
+[7.623529] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/rust/src/msg.rs\n'}
+[7.631947] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/rust/src/msg/rmw.rs\n'}
+[7.639879] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/BaseDeviceControl.idl\n'}
+[7.647552] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotControl.idl\n'}
+[7.655627] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/SensorStates.idl\n'}
+[7.663612] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/DisplayData.idl\n'}
+[7.671471] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotReport.idl\n'}
+[7.679132] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/BaseDeviceControl.msg\n'}
+[7.687040] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotControl.msg\n'}
+[7.694713] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/SensorStates.msg\n'}
+[7.702550] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/DisplayData.msg\n'}
+[7.709976] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/msg/RobotReport.msg\n'}
+[7.717966] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/ament_index/resource_index/package_run_dependencies/mission_interfaces\n'}
+[7.722185] (-) TimerEvent: {}
+[7.726286] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/ament_index/resource_index/parent_prefix_path/mission_interfaces\n'}
+[7.734540] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/ament_prefix_path.sh\n'}
+[7.742357] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/ament_prefix_path.dsv\n'}
+[7.749677] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/path.sh\n'}
+[7.757958] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/environment/path.dsv\n'}
+[7.767263] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/local_setup.bash\n'}
+[7.776976] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/local_setup.sh\n'}
+[7.785336] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/local_setup.zsh\n'}
+[7.793280] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/local_setup.dsv\n'}
+[7.801376] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/package.dsv\n'}
+[7.809498] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/ament_index/resource_index/packages/mission_interfaces\n'}
+[7.816947] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[7.822256] (-) TimerEvent: {}
+[7.825425] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[7.833922] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[7.841577] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[7.849340] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.857798] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.865834] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.873678] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[7.881346] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfacesConfig.cmake\n'}
+[7.889256] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfacesConfig-version.cmake\n'}
+[7.897371] (mission_interfaces) StdoutLine: {'line': b'-- Symlinking: /workspace/install/mission_interfaces/share/mission_interfaces/package.xml\n'}
+[7.904750] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_generator_c.so\n'}
+[7.905329] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_generator_c.so" to ""\n'}
+[7.905466] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[7.905827] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[7.905962] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[7.906276] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[7.906409] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_c.so\n'}
+[7.906653] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[7.906777] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[7.907154] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[7.907284] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[7.907697] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[7.907825] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_cpp.so\n'}
+[7.908067] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[7.922336] (-) TimerEvent: {}
+[7.945639] (mission_interfaces) StdoutLine: {'line': b"Listing '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces'...\n"}
+[7.945851] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/__init__.py'...\n"}
+[7.945991] (mission_interfaces) StdoutLine: {'line': b"Listing '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg'...\n"}
+[7.946124] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/__init__.py'...\n"}
+[7.946297] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_base_device_control.py'...\n"}
+[7.946388] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_display_data.py'...\n"}
+[7.946465] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_control.py'...\n"}
+[7.946537] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_robot_report.py'...\n"}
+[7.946625] (mission_interfaces) StdoutLine: {'line': b"Compiling '/workspace/install/mission_interfaces/lib/python3.12/site-packages/mission_interfaces/msg/_sensor_states.py'...\n"}
+[7.950688] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_generator_py.so\n'}
+[7.951299] (mission_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/install/mission_interfaces/lib/libmission_interfaces__rosidl_generator_py.so" to ""\n'}
+[7.951435] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_generator_cExport.cmake\n'}
+[7.951546] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.951666] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.951795] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.951936] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.952059] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.952208] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[7.952331] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.952462] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_generator_cppExport.cmake\n'}
+[7.952603] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.952729] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.952863] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.952993] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.953128] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[7.953277] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/mission_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.953415] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_generator_pyExport.cmake\n'}
+[7.953536] (mission_interfaces) StdoutLine: {'line': b'-- Installing: /workspace/install/mission_interfaces/share/mission_interfaces/cmake/export_mission_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.955645] (mission_interfaces) CommandEnded: {'returncode': 0}
+[7.976033] (mission_interfaces) JobEnded: {'identifier': 'mission_interfaces', 'rc': 0}
+[7.976535] (mission_state_machine) JobStarted: {'identifier': 'mission_state_machine'}
+[8.022430] (-) TimerEvent: {}
+[8.122667] (-) TimerEvent: {}
+[8.222916] (-) TimerEvent: {}
+[8.323177] (-) TimerEvent: {}
+[8.423419] (-) TimerEvent: {}
+[8.523659] (-) TimerEvent: {}
+[8.623876] (-) TimerEvent: {}
+[8.724127] (-) TimerEvent: {}
+[8.746888] (mission_state_machine) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/build/mission_state_machine/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/build/mission_state_machine', 'env': OrderedDict({'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'HOSTNAME': '7b061ff8b7a3', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/workspace/install/mission_interfaces/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/mujoco_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ubuntu', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'MUJOCO_GL': 'glfw', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/tmp/.Xauthority', 'AMENT_PREFIX_PATH': '/workspace/install/mission_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/build/mission_state_machine', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/build/mission_state_machine/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/mission_state_machine/lib/python3.12/site-packages:/workspace/install/mission_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/install/mission_interfaces:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[8.824206] (-) TimerEvent: {}
+[8.924443] (-) TimerEvent: {}
+[8.963362] (mission_state_machine) StdoutLine: {'line': b'running develop\n'}
+[9.024542] (-) TimerEvent: {}
+[9.077879] (mission_state_machine) StdoutLine: {'line': b'running egg_info\n'}
+[9.078094] (mission_state_machine) StdoutLine: {'line': b'creating mission_state_machine.egg-info\n'}
+[9.088840] (mission_state_machine) StdoutLine: {'line': b'writing mission_state_machine.egg-info/PKG-INFO\n'}
+[9.089065] (mission_state_machine) StdoutLine: {'line': b'writing dependency_links to mission_state_machine.egg-info/dependency_links.txt\n'}
+[9.089289] (mission_state_machine) StdoutLine: {'line': b'writing entry points to mission_state_machine.egg-info/entry_points.txt\n'}
+[9.089468] (mission_state_machine) StdoutLine: {'line': b'writing requirements to mission_state_machine.egg-info/requires.txt\n'}
+[9.089548] (mission_state_machine) StdoutLine: {'line': b'writing top-level names to mission_state_machine.egg-info/top_level.txt\n'}
+[9.089652] (mission_state_machine) StdoutLine: {'line': b"writing manifest file 'mission_state_machine.egg-info/SOURCES.txt'\n"}
+[9.112053] (mission_state_machine) StdoutLine: {'line': b"reading manifest file 'mission_state_machine.egg-info/SOURCES.txt'\n"}
+[9.112328] (mission_state_machine) StdoutLine: {'line': b"writing manifest file 'mission_state_machine.egg-info/SOURCES.txt'\n"}
+[9.124539] (mission_state_machine) StdoutLine: {'line': b'running build_ext\n'}
+[9.124724] (-) TimerEvent: {}
+[9.124815] (mission_state_machine) StdoutLine: {'line': b'Creating /workspace/install/mission_state_machine/lib/python3.12/site-packages/mission-state-machine.egg-link (link to .)\n'}
+[9.125296] (mission_state_machine) StdoutLine: {'line': b'Installing mission_state_machine script to /workspace/install/mission_state_machine/lib/mission_state_machine\n'}
+[9.125593] (mission_state_machine) StdoutLine: {'line': b'\n'}
+[9.125782] (mission_state_machine) StdoutLine: {'line': b'Installed /workspace/build/mission_state_machine\n'}
+[9.125919] (mission_state_machine) StdoutLine: {'line': b'running symlink_data\n'}
+[9.126012] (mission_state_machine) StdoutLine: {'line': b'creating /workspace/install/mission_state_machine/share/ament_index\n'}
+[9.126082] (mission_state_machine) StdoutLine: {'line': b'creating /workspace/install/mission_state_machine/share/ament_index/resource_index\n'}
+[9.126179] (mission_state_machine) StdoutLine: {'line': b'creating /workspace/install/mission_state_machine/share/ament_index/resource_index/packages\n'}
+[9.126281] (mission_state_machine) StdoutLine: {'line': b'symbolically linking /workspace/build/mission_state_machine/resource/mission_state_machine -> /workspace/install/mission_state_machine/share/ament_index/resource_index/packages\n'}
+[9.126356] (mission_state_machine) StdoutLine: {'line': b'symbolically linking /workspace/build/mission_state_machine/package.xml -> /workspace/install/mission_state_machine/share/mission_state_machine\n'}
+[9.126433] (mission_state_machine) StdoutLine: {'line': b'creating /workspace/install/mission_state_machine/share/mission_state_machine/launch\n'}
+[9.126496] (mission_state_machine) StdoutLine: {'line': b'symbolically linking /workspace/build/mission_state_machine/launch/mission.launch.py -> /workspace/install/mission_state_machine/share/mission_state_machine/launch\n'}
+[9.126557] (mission_state_machine) StdoutLine: {'line': b'creating /workspace/install/mission_state_machine/share/mission_state_machine/config\n'}
+[9.126618] (mission_state_machine) StdoutLine: {'line': b'symbolically linking /workspace/build/mission_state_machine/config/mission.yaml -> /workspace/install/mission_state_machine/share/mission_state_machine/config\n'}
+[9.153887] (mission_state_machine) CommandEnded: {'returncode': 0}
+[9.159579] (mission_state_machine) JobEnded: {'identifier': 'mission_state_machine', 'rc': 0}
+[9.160210] (-) EventReactorShutdown: {}

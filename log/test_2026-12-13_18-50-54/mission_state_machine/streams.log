@@ -1,0 +1,26 @@
+[0.165s] Invoking command in '/workspace/src/mission_state_machine': PYTEST_ADDOPTS=--tb=short --junit-xml=/workspace/build/mission_state_machine/pytest.xml --junit-prefix=mission_state_machine -o cache_dir=/workspace/build/mission_state_machine/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[0.417s] [1m============================= test session starts ==============================[0m
+[0.417s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[0.420s] cachedir: /workspace/build/mission_state_machine/.pytest_cache
+[0.420s] rootdir: /workspace/src/mission_state_machine
+[0.420s] plugins: ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.12, ament-xmllint-0.17.5, typeguard-4.1.5, colcon-core-0.21.3
+[0.954s] [1mcollecting ... [0m[1m
+[0.958s] collecting 0 items / 1 error                                                   [0m[1m
+[0.958s] collected 0 items / 1 error                                                    [0m
+[0.981s] 
+[0.981s] ==================================== ERRORS ====================================
+[0.982s] [31m[1m____________________ ERROR collecting test/test_mission.py _____________________[0m
+[0.982s] [31mImportError while importing test module '/workspace/src/mission_state_machine/test/test_mission.py'.
+[0.982s] Hint: make sure your test modules/packages have valid Python names.
+[0.982s] Traceback:
+[0.982s] /usr/lib/python3.12/importlib/__init__.py:90: in import_module
+[0.982s]     return _bootstrap._gcd_import(name[level:], package, level)
+[0.982s] test/test_mission.py:21: in <module>
+[0.982s]     from src.mission_state_machine.mission_state_machine.rosnode import MissionStateMachineNode
+[0.982s] E   ModuleNotFoundError: No module named 'src'[0m
+[0.982s] ---- generated xml file: /workspace/build/mission_state_machine/pytest.xml -----
+[0.982s] [36m[1m=========================== short test summary info ============================[0m
+[0.982s] [31mERROR[0m test/test_mission.py
+[0.983s] !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+[0.983s] [31m=============================== [31m[1m1 error[0m[31m in 0.56s[0m[31m ===============================[0m
+[1.054s] Invoked command in '/workspace/src/mission_state_machine' returned '2': PYTEST_ADDOPTS=--tb=short --junit-xml=/workspace/build/mission_state_machine/pytest.xml --junit-prefix=mission_state_machine -o cache_dir=/workspace/build/mission_state_machine/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest

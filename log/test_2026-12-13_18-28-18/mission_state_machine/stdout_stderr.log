@@ -1,0 +1,24 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /workspace/build/mission_state_machine/.pytest_cache
+rootdir: /workspace/src/mission_state_machine
+plugins: ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.12, ament-xmllint-0.17.5, typeguard-4.1.5, colcon-core-0.21.3
+[1mcollecting ... [0m[1m
+collecting 0 items / 1 error                                                   [0m[1m
+collected 0 items / 1 error                                                    [0m
+
+==================================== ERRORS ====================================
+[31m[1m____________________ ERROR collecting test/test_mission.py _____________________[0m
+[31mImportError while importing test module '/workspace/src/mission_state_machine/test/test_mission.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test/test_mission.py:21: in <module>
+    from src.mission_state_machine.mission_state_machine.rosnode import MissionStateMachineNode
+E   ModuleNotFoundError: No module named 'src'[0m
+---- generated xml file: /workspace/build/mission_state_machine/pytest.xml -----
+[36m[1m=========================== short test summary info ============================[0m
+[31mERROR[0m test/test_mission.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+[31m=============================== [31m[1m1 error[0m[31m in 0.54s[0m[31m ===============================[0m

@@ -1,0 +1,56 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mission_interfaces/msg/RobotReport.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+#include "geometry_msgs/msg/Twist.idl"
+#include "mission_interfaces/msg/SensorStates.idl"
+#include "nav_msgs/msg/Odometry.idl"
+#include "sensor_msgs/msg/Imu.idl"
+#include "sensor_msgs/msg/LaserScan.idl"
+#include "std_msgs/msg/Float32MultiArray.idl"
+#include "std_msgs/msg/Header.idl"
+
+module mission_interfaces {
+  module msg {
+    struct RobotReport {
+      std_msgs::msg::Header header;
+
+      string state;
+
+      boolean paused;
+
+      string reason;
+
+      string interlock;
+
+      uint32 step;
+
+      uint32 total_steps;
+
+      sequence<string> stale_inputs;
+
+      mission_interfaces::msg::SensorStates sensors;
+
+      sensor_msgs::msg::LaserScan scan;
+
+      std_msgs::msg::Float32MultiArray distances;
+
+      std_msgs::msg::Float32MultiArray line_values;
+
+      sensor_msgs::msg::Imu imu;
+
+      nav_msgs::msg::Odometry odometry;
+
+      geometry_msgs::msg::Twist cmd_vel;
+
+      geometry_msgs::msg::PoseStamped target;
+
+      string nav_status;
+
+      @verbatim (language="comment", text=
+        "-1 until feedback arrives.")
+      float distance_remaining;
+    };
+  };
+};

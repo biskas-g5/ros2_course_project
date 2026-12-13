@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__type_support.c.o"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__type_support.c.o.d"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/display_data__type_support.c.o"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/display_data__type_support.c.o.d"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_control__type_support.c.o"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_control__type_support.c.o.d"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_report__type_support.c.o"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_report__type_support.c.o.d"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/sensor_states__type_support.c.o"
+  "CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/sensor_states__type_support.c.o.d"
+  "libmission_interfaces__rosidl_typesupport_introspection_c.pdb"
+  "libmission_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/base_device_control__type_support.c"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/display_data__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/display_data__type_support.c"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_control__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_control__type_support.c"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_report__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/robot_report__type_support.c"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/sensor_states__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/mission_interfaces/msg/detail/sensor_states__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/mission_interfaces__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

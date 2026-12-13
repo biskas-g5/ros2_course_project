@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mission_interfaces/msg/DisplayData.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/Imu.idl"
+#include "std_msgs/msg/Header.idl"
+
+module mission_interfaces {
+  module msg {
+    struct DisplayData {
+      std_msgs::msg::Header header;
+
+      string state;
+
+      boolean paused;
+
+      sequence<string> stale_inputs;
+
+      sequence<float> distances;
+
+      sequence<float> line_values;
+
+      sequence<float> motor_speeds;
+
+      sensor_msgs::msg::Imu imu;
+    };
+  };
+};

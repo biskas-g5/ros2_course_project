@@ -1,0 +1,19 @@
+std_msgs/Header header
+string state
+bool paused
+string reason
+string interlock
+uint32 step
+uint32 total_steps
+string[] stale_inputs
+SensorStates sensors
+sensor_msgs/LaserScan scan
+std_msgs/Float32MultiArray distances
+std_msgs/Float32MultiArray line_values
+sensor_msgs/Imu imu
+nav_msgs/Odometry odometry
+geometry_msgs/Twist cmd_vel
+geometry_msgs/PoseStamped target
+string nav_status
+# -1 until feedback arrives.
+float32 distance_remaining

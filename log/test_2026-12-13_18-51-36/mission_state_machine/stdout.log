@@ -1,0 +1,12 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /workspace/build/mission_state_machine/.pytest_cache
+rootdir: /workspace/src/mission_state_machine
+plugins: ament-pep257-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.12, ament-xmllint-0.17.5, typeguard-4.1.5, colcon-core-0.21.3
+[1mcollecting ... [0m[1m
+collected 10 items                                                             [0m
+
+test/test_mission.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                          [100%][0m
+
+---- generated xml file: /workspace/build/mission_state_machine/pytest.xml -----
+[32m============================== [32m[1m10 passed[0m[32m in 3.18s[0m[32m ==============================[0m

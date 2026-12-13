@@ -1,0 +1,10 @@
+{
+  "package_name": "mission_interfaces",
+  "non_idl_tuples": [
+    "/workspace/src/mission_interfaces:msg/BaseDeviceControl.msg",
+    "/workspace/src/mission_interfaces:msg/RobotControl.msg",
+    "/workspace/src/mission_interfaces:msg/SensorStates.msg",
+    "/workspace/src/mission_interfaces:msg/DisplayData.msg",
+    "/workspace/src/mission_interfaces:msg/RobotReport.msg"
+  ]
+}

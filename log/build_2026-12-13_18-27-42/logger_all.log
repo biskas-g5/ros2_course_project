@@ -1,0 +1,240 @@
+[0.083s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-up-to', 'mission_state_machine']
+[0.083s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=['mission_state_machine'], packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7fc946b84500>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fc946cda780>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fc946cda780>>, mixin_verb=('build',))
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.117s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspace'
+[0.117s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.118s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['colcon_meta']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'colcon_meta'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['ros']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'ros'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['cmake', 'python']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'cmake'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'python'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extensions ['python_setup_py']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(ddd) by extension 'python_setup_py'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'ignore_ament_install'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['colcon_pkg']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'colcon_pkg'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['colcon_meta']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'colcon_meta'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['ros']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'ros'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['cmake', 'python']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'cmake'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'python'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extensions ['python_setup_py']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(docker) by extension 'python_setup_py'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_interfaces) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mission_interfaces' with type 'ros.ament_cmake' and name 'mission_interfaces'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_state_machine) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mission_state_machine' with type 'ros.ament_python' and name 'mission_state_machine'
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.145s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.161s] Level 5:colcon.colcon_core.verb:set package 'mission_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.161s] DEBUG:colcon.colcon_core.verb:Building package 'mission_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/build/mission_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/install/mission_interfaces', 'merge_install': False, 'path': '/workspace/src/mission_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_args' from command line to 'None'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_target' from command line to 'None'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_clean_cache' from command line to 'False'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_clean_first' from command line to 'False'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'cmake_force_configure' from command line to 'False'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'ament_cmake_args' from command line to 'None'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'catkin_cmake_args' from command line to 'None'
+[0.162s] Level 5:colcon.colcon_core.verb:set package 'mission_state_machine' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.162s] DEBUG:colcon.colcon_core.verb:Building package 'mission_state_machine' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspace/build/mission_state_machine', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspace/install/mission_state_machine', 'merge_install': False, 'path': '/workspace/src/mission_state_machine', 'symlink_install': True, 'test_result_base': None}
+[0.162s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.163s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.163s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspace/src/mission_interfaces' with build type 'ament_cmake'
+[0.163s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspace/src/mission_interfaces'
+[0.165s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.165s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.165s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.172s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/build/mission_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /workspace/src/mission_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspace/install/mission_interfaces
+[3.012s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/build/mission_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /workspace/src/mission_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspace/install/mission_interfaces
+[3.013s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/build/mission_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/build/mission_interfaces -- -j12 -l12
+[6.920s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/build/mission_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/build/mission_interfaces -- -j12 -l12
+[6.929s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/build/mission_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/build/mission_interfaces
+[8.118s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mission_interfaces)
+[8.119s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/build/mission_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/build/mission_interfaces
+[8.121s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces' for CMake module files
+[8.121s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces' for CMake config files
+[8.122s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'cmake_prefix_path')
+[8.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.ps1'
+[8.123s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.dsv'
+[8.123s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.sh'
+[8.124s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib'
+[8.124s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'ld_library_path_lib')
+[8.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.ps1'
+[8.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.dsv'
+[8.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.sh'
+[8.125s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/bin'
+[8.125s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib/pkgconfig/mission_interfaces.pc'
+[8.127s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib/python3.12/site-packages'
+[8.127s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'pythonpath')
+[8.127s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.ps1'
+[8.127s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.dsv'
+[8.127s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.sh'
+[8.128s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/bin'
+[8.128s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.ps1'
+[8.129s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/package.dsv'
+[8.129s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.sh'
+[8.130s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.bash'
+[8.130s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.zsh'
+[8.131s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/install/mission_interfaces/share/colcon-core/packages/mission_interfaces)
+[8.131s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mission_interfaces)
+[8.131s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces' for CMake module files
+[8.132s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces' for CMake config files
+[8.133s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'cmake_prefix_path')
+[8.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.ps1'
+[8.133s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.dsv'
+[8.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/cmake_prefix_path.sh'
+[8.134s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib'
+[8.134s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'ld_library_path_lib')
+[8.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.ps1'
+[8.134s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.dsv'
+[8.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/ld_library_path_lib.sh'
+[8.135s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/bin'
+[8.135s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib/pkgconfig/mission_interfaces.pc'
+[8.135s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/lib/python3.12/site-packages'
+[8.135s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_interfaces', 'pythonpath')
+[8.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.ps1'
+[8.135s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.dsv'
+[8.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_interfaces/share/mission_interfaces/hook/pythonpath.sh'
+[8.136s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_interfaces/bin'
+[8.136s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.ps1'
+[8.137s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/install/mission_interfaces/share/mission_interfaces/package.dsv'
+[8.137s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.sh'
+[8.138s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.bash'
+[8.138s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_interfaces/share/mission_interfaces/package.zsh'
+[8.138s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/install/mission_interfaces/share/colcon-core/packages/mission_interfaces)
+[8.138s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/workspace/src/mission_state_machine' with build type 'ament_python'
+[8.138s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_state_machine', 'ament_prefix_path')
+[8.139s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_state_machine/share/mission_state_machine/hook/ament_prefix_path.ps1'
+[8.139s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_state_machine/share/mission_state_machine/hook/ament_prefix_path.dsv'
+[8.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_state_machine/share/mission_state_machine/hook/ament_prefix_path.sh'
+[8.140s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.140s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.300s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/workspace/src/mission_state_machine'
+[8.300s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.300s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.683s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_py, upload, install_egg_info, install_lib, install_scripts, alias, test, dist_info, bdist_wheel, upload_docs, install_headers, install, bdist, build, register, saveopts, symlink_data, check, build_scripts, install_data, build_clib, build_ext, bdist_egg, easy_install, editable_wheel, egg_info, clean, sdist, bdist_dumb, setopt, bdist_rpm, develop, rotate
+[8.909s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --dry-run, --help, --install-dir, --upgrade, --build-directory, --version, --no-deps, --user, --index-url, --no-user-cfg, --quiet, --allow-hosts, --find-links, --always-unzip, --script-dir, --site-dirs, --multi-version, --always-copy, --editable, --local-snapshots-ok, --uninstall, --install-layout, --zip-ok, --optimize, --exclude-scripts, --force-installation-into-system-dir, --record, --no-find-links, --verbose, --prefix, --egg-path
+[8.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspace/build/mission_state_machine': AMENT_PREFIX_PATH=/workspace/install/mission_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspace/install/mission_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspace/install/mission_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspace/build/mission_state_machine/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/mission_state_machine/lib/python3.12/site-packages:/workspace/install/mission_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/build/mission_state_machine/build --no-deps symlink_data
+[9.316s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_state_machine', 'pythonpath_develop')
+[9.317s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.ps1'
+[9.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspace/build/mission_state_machine' returned '0': AMENT_PREFIX_PATH=/workspace/install/mission_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/workspace/install/mission_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/workspace/install/mission_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/workspace/build/mission_state_machine/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/mission_state_machine/lib/python3.12/site-packages:/workspace/install/mission_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/build/mission_state_machine/build --no-deps symlink_data
+[9.317s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.dsv'
+[9.318s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/build/mission_state_machine/share/mission_state_machine/hook/pythonpath_develop.sh'
+[9.318s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine' for CMake module files
+[9.318s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine' for CMake config files
+[9.319s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine/lib'
+[9.319s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine/bin'
+[9.319s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine/lib/pkgconfig/mission_state_machine.pc'
+[9.319s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine/lib/python3.12/site-packages'
+[9.319s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_state_machine', 'pythonpath')
+[9.319s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_state_machine/share/mission_state_machine/hook/pythonpath.ps1'
+[9.319s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspace/install/mission_state_machine/share/mission_state_machine/hook/pythonpath.dsv'
+[9.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspace/install/mission_state_machine/share/mission_state_machine/hook/pythonpath.sh'
+[9.320s] Level 1:colcon.colcon_core.environment:checking '/workspace/install/mission_state_machine/bin'
+[9.320s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mission_state_machine)
+[9.320s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_state_machine/share/mission_state_machine/package.ps1'
+[9.321s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspace/install/mission_state_machine/share/mission_state_machine/package.dsv'
+[9.321s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_state_machine/share/mission_state_machine/package.sh'
+[9.321s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_state_machine/share/mission_state_machine/package.bash'
+[9.322s] INFO:colcon.colcon_core.shell:Creating package script '/workspace/install/mission_state_machine/share/mission_state_machine/package.zsh'
+[9.322s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspace/install/mission_state_machine/share/colcon-core/packages/mission_state_machine)
+[9.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.323s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.323s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.323s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.329s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[9.329s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.329s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.329s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.329s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.InvalidFileContent: D-Bus library appears to be incorrectly set up: see the manual page for dbus-uuidgen to correct this issue. (Failed to open "/var/lib/dbus/machine-id": No such file or directory; UUID file '/etc/machine-id' should contain a hex string of length 32, not length 0, with no other text)
+[9.329s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.329s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/install/local_setup.ps1'
+[9.330s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspace/install/_local_setup_util_ps1.py'
+[9.331s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/install/setup.ps1'
+[9.332s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/install/local_setup.sh'
+[9.332s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspace/install/_local_setup_util_sh.py'
+[9.332s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/install/setup.sh'
+[9.333s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/install/local_setup.bash'
+[9.333s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/install/setup.bash'
+[9.334s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspace/install/local_setup.zsh'
+[9.334s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspace/install/setup.zsh'
